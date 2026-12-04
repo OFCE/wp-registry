@@ -8,6 +8,15 @@
       "contact": "elliot.aurissergues@sciencespo.fr",
       "registered-by": "ellaurscpo",
       "registered-at": "2026-10-30"
+    },
+    {
+      "pb": 2,
+      "pb_series": "ife",
+      "type": "repo",
+      "source-repo": "OFCE/pb-ceskvv-chnfr",
+      "contact": "83975035+ellaurscpo@users.noreply.github.com",
+      "registered-by": "ellaurscpo",
+      "registered-at": "2026-12-04"
     }
   ]
 }
