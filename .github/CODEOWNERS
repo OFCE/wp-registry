@@ -1,4 +1,4 @@
 # .github/CODEOWNERS
-*              @xtimbeau
-/wp/           @xtimbeau
-/pb/           @xtimbeau
+*              @xtimbeau @anissaOFCE
+/wp/           @xtimbeau @anissaOFCE
+/pb/           @xtimbeau @anissaOFCE
