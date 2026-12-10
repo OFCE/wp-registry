@@ -168,6 +168,15 @@
       "contact": "pablo.aguilarperez@sciencespo.fr",
       "registered-by": "pabloapx",
       "registered-at": "2026-12-10"
+    },
+    {
+      "annee": 2026,
+      "wp": 19,
+      "type": "repo",
+      "source-repo": "OFCE/wp-paguilar-donneesbanquescentrales",
+      "contact": "pablo.aguilarperez@sciencespo.fr",
+      "registered-by": "pabloapx",
+      "registered-at": "2026-12-10"
     }
   ]
 }
