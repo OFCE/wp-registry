@@ -159,6 +159,15 @@
       "contact": "wibauxp@gmail.com",
       "registered-by": "pwibaux",
       "registered-at": "2026-12-07"
+    },
+    {
+      "annee": 2026,
+      "wp": 18,
+      "type": "repo",
+      "source-repo": "OFCE/wp-paguilar-donneesbanquescentrales",
+      "contact": "pablo.aguilarperez@sciencespo.fr",
+      "registered-by": "pabloapx",
+      "registered-at": "2026-12-10"
     }
   ]
 }
