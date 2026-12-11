@@ -26,6 +26,15 @@
       "contact": "elliot.aurissergues@sciences-po.fr",
       "registered-by": "ellaurscpo",
       "registered-at": "2026-12-08"
+    },
+    {
+      "pb": 4,
+      "pb_series": "ife",
+      "type": "repo",
+      "source-repo": "OFCE/pb-bceh-fipudpt",
+      "contact": "elliot.aurissergues@sciencespo.fr",
+      "registered-by": "ellaurscpo",
+      "registered-at": "2026-12-11"
     }
   ]
 }
