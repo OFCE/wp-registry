@@ -35,6 +35,15 @@
       "contact": "elliot.aurissergues@sciencespo.fr",
       "registered-by": "ellaurscpo",
       "registered-at": "2026-12-11"
+    },
+    {
+      "pb": 5,
+      "pb_series": "ife",
+      "type": "repo",
+      "source-repo": "OFCE/pb-cgemlr-commerce",
+      "contact": "elliot.aurissergues@sciences-po.fr",
+      "registered-by": "ellaurscpo",
+      "registered-at": "2026-12-14"
     }
   ]
 }
