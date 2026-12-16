@@ -44,6 +44,15 @@
       "contact": "elliot.aurissergues@sciences-po.fr",
       "registered-by": "ellaurscpo",
       "registered-at": "2026-12-14"
+    },
+    {
+      "pb": 6,
+      "pb_series": "ife",
+      "type": "repo",
+      "source-repo": "OFCE/pb-vvln-compet",
+      "contact": "elliot.aurissergues@sciencespo.fr",
+      "registered-by": "ellaurscpo",
+      "registered-at": "2026-12-16"
     }
   ]
 }
