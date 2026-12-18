@@ -53,6 +53,15 @@
       "contact": "elliot.aurissergues@sciencespo.fr",
       "registered-by": "ellaurscpo",
       "registered-at": "2026-12-16"
+    },
+    {
+      "pb": 7,
+      "pb_series": "ife",
+      "type": "repo",
+      "source-repo": "OFCE/pb-cbpm-ofcn",
+      "contact": "elliot.aurissergues@sciencespo.fr",
+      "registered-by": "ellaurscpo",
+      "registered-at": "2026-12-18"
     }
   ]
 }
